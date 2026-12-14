@@ -1,49 +1,40 @@
-# 🧾 Procurement Interview Questions Bangladesh — Easy CV BD | প্রকিউরমেন্ট ইন্টারভিউ প্রশ্ন ও টিপস
+# Procurement Interview Questions Bangladesh — প্রকিউরমেন্ট ইন্টারভিউ প্রশ্ন
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+পারচেজ, সোর্সিং ও ভেন্ডর ম্যানেজমেন্ট পদের ভাইভায় **RFQ, PO, comparative statement** আর **দাম নেগোশিয়েশন** থেকে প্রশ্ন আসেই। এই পেজে **procurement viva questions**-এর নমুনা ও প্রস্তুতির দিকনির্দেশনা দেওয়া হলো।
 
-**Procurement interview questions and viva tips for Bangladesh** by Easy CV BD — sample questions for purchase, sourcing and vendor management jobs.
+👉 **[লাইভ procurement প্রশ্ন অনুশীলন করুন](https://easycvbd.com/interview-question-generator/procurement-interview-questions.php)** · [সব interview category](https://easycvbd.com/interview-question-generator/)
 
-**Easy CV BD-এর বাংলাদেশের প্রকিউরমেন্ট ইন্টারভিউ প্রশ্ন ও ভাইভা টিপস** — পারচেজ, সোর্সিং ও ভেন্ডর ম্যানেজমেন্ট চাকরির নমুনা প্রশ্ন।
+## নমুনা প্রশ্ন (Sample Questions)
 
-> ✅ Public demo/SEO guide only — README only, sample questions only, no source code, no full dump. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, শুধু নমুনা প্রশ্ন, সোর্স কোড নেই।
+1. Tell us about yourself.
+2. What is RFQ, PO and comparative statement?
+3. How do you select a vendor?
+4. How do you negotiate price?
+5. How do you avoid purchase delay?
 
-## 🔗 Links / লিংক
+## যেসব বিষয়ে প্রস্তুতি নেবেন
 
-| Item | Link |
-|---|---|
-| 👉 Live procurement questions / লাইভ প্রকিউরমেন্ট প্রশ্ন | https://easycvbd.com/interview-question-generator/procurement-interview-questions.php |
-| 🎤 All interview categories / সব ইন্টারভিউ ক্যাটাগরি | https://easycvbd.com/interview-question-generator/ |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+- **ক্রয় প্রক্রিয়া** — requisition থেকে RFQ, comparative statement, PO ও delivery পর্যন্ত ধাপ
+- **Vendor selection** — দাম, মান, সময় ও আগের পারফরম্যান্স যাচাই
+- **Negotiation** — বাজারদর জেনে যুক্তিসংগত দামে সমঝোতা
+- **Excel ও ডকুমেন্টেশন** — quotation তুলনা, রেকর্ড ও follow-up
 
-## 📝 Sample Questions / নমুনা প্রশ্ন
+## উত্তর দেওয়ার টিপস
 
-| # | English | বাংলা |
-|---|---|---|
-| 1 | Tell us about yourself. | আপনার সম্পর্কে বলুন। |
-| 2 | What is RFQ, PO and comparative statement? | RFQ, PO ও কম্পারেটিভ স্টেটমেন্ট কী? |
-| 3 | How do you select a vendor? | ভেন্ডর কীভাবে নির্বাচন করেন? |
-| 4 | How do you negotiate price? | দাম কীভাবে নেগোশিয়েট করেন? |
-| 5 | How do you avoid purchase delay? | পারচেজ বিলম্ব কীভাবে এড়াবেন? |
+- RFQ, PO, vendor, negotiation ও Excel-এর মৌলিক বিষয় ঝালাই করুন
+- খরচ সাশ্রয়ের বাস্তব উদাহরণ দিন
+- ফরমাল পোশাকে আগে পৌঁছান, সংক্ষেপে ও আত্মবিশ্বাসের সঙ্গে উত্তর দিন
 
-## 💡 Interview Tips / ইন্টারভিউ টিপস
+লাইভ পেজে Fresher ও Experienced — দুই স্তরের প্রশ্ন আলাদা করে অনুশীলন করা যায়, সঙ্গে আছে MCQ mock test।
 
-| English | বাংলা |
-|---|---|
-| Revise RFQ, PO, vendor, negotiation and Excel basics | RFQ, PO, ভেন্ডর, নেগোশিয়েশন ও Excel মৌলিক বিষয় ঝালাই করুন |
-| Formal dress, arrive early, answer short and confident | ফরমাল পোশাক, আগে পৌঁছান, সংক্ষেপে আত্মবিশ্বাসে উত্তর দিন |
+## সাধারণ প্রশ্ন
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**আরও প্রশ্ন কোথায় পাব?**
+উপরের লাইভ procurement category পেজে পুরো প্রশ্নের সেট আছে।
 
-Screenshot placeholder: live page above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ পেজ উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+**Interview-এর আগে CV ঠিক করব কীভাবে?**
+[CV Maker](https://easycvbd.com/resume) দিয়ে সাজিয়ে PDF download করুন।
 
-## 🔑 Keywords / কিওয়ার্ড
+---
 
-`procurement interview bangladesh` · `procurement viva bd` · `প্রকিউরমেন্ট ইন্টারভিউ প্রশ্ন` · `প্রকিউরমেন্ট ভাইভা` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| More questions? | আরও প্রশ্ন? | ✅ Open the live category page. / লাইভ ক্যাটাগরি পেজ খুলুন। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — procurement interview questions, viva tips ও career tools: [easycvbd.com](https://easycvbd.com/)*
